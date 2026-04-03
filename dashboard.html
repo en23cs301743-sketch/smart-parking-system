@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>🚗 Dashboard</h2>
+
+<div class="card">
+    <h3>Total: {{total}}</h3>
+    <h3>Occupied: {{occupied}}</h3>
+    <h3>Available: {{available}}</h3>
+</div>
+
+<div class="grid">
+{% for s in slots %}
+<div class="{{ 'available' if s[2]=='Available' else 'occupied' }}">
+    <h4>Slot {{s[1]}}</h4>
+
+    {% if s[2]=='Available' %}
+    <form method="post" action="/book/{{s[0]}}">
+        <input name="vehicle" placeholder="Vehicle No" required>
+        <button>Book</button>
+    </form>
+    {% else %}
+    <a href="/release/{{s[0]}}"><button>Release</button></a>
+    {% endif %}
+
+</div>
+{% endfor %}
+</div>
+
+{% endblock %}

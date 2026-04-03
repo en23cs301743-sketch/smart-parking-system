@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+</head>
+<body>
+
+<div class="login-container">
+    <form method="post" class="login-box">
+        <h2>🚗 Create Account</h2>
+
+        <input type="text" name="username" placeholder="Enter Username" required>
+        <input type="password" name="password" placeholder="Enter Password" required>
+
+        <button type="submit">Register</button>
+
+        <p style="margin-top:15px;">
+            Already have account? <a href="/login">Login</a>
+        </p>
+    </form>
+</div>
+
+</body>
+</html>

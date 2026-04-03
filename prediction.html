@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>🤖 AI Parking Prediction</h2>
+
+<!-- AI INSIGHTS -->
+<div class="card">
+    <h3>🔥 Peak Day: {{peak}}</h3>
+    <h3>📊 Average Demand: {{avg}}</h3>
+</div>
+
+<!-- GRAPH -->
+<canvas id="myChart"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+var ctx = document.getElementById('myChart').getContext('2d');
+
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: {{ labels | tojson }},
+        datasets: [{
+            label: 'Predicted Vehicles',
+            data: {{ values | tojson }},
+        }]
+    }
+});
+</script>
+
+<br><br>
+
+<!-- TABLE -->
+<table>
+<tr>
+<th>Day</th>
+<th>Prediction</th>
+</tr>
+
+{% for i in range(labels|length) %}
+<tr>
+<td>{{ labels[i] }}</td>
+<td>{{ values[i] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

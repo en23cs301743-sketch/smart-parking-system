@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    display: flex;
+    background: #0f2027;
+    color: white;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #1c1c1c;
+    padding-top: 20px;
+    position: fixed;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* SIDEBAR BUTTONS */
+.sidebar a {
+    display: block;
+    padding: 12px;
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+    background: #2c5364;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #00c6ff;
+    transform: scale(1.05);
+}
+
+/* MAIN */
+.main {
+    margin-left: 250px;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+
+/* CARDS */
+.card {
+    background: #2c5364;
+    padding: 20px;
+    margin: 15px auto;
+    width: 320px;
+    border-radius: 15px;
+    font-size: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+/* SLOT BOX */
+.available {
+    background: #00c853;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.occupied {
+    background: #d50000;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.available:hover,
+.occupied:hover {
+    transform: scale(1.05);
+}
+
+/* INPUT */
+input {
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: none;
+}
+
+/* BUTTON */
+button {
+    padding: 8px 12px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: white;
+    font-weight: bold;
+}
+
+/* TABLE */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 85%;
+    font-size: 18px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid white;
+}
+
+th {
+    background: #2c5364;
+}

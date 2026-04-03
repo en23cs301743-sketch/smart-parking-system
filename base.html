@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+
+<!-- ICONS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🚗 Parking</h2>
+
+    <a href="/dashboard"><i class="fa fa-home"></i> Dashboard</a>
+    <a href="/history"><i class="fa fa-clock"></i> History</a>
+    <a href="/search"><i class="fa fa-search"></i> Search</a>
+    <a href="/admin"><i class="fa fa-user"></i> Admin</a>
+    <a href="/prediction"><i class="fa fa-chart-bar"></i> Prediction</a>
+    <a href="/logout"><i class="fa fa-sign-out-alt"></i> Logout</a>
+</div>
+
+<div class="main">
+{% block content %}{% endblock %}
+</div>
+
+</body>
+</html>

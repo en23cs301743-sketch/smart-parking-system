@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Parking History</h2>
+
+<table>
+<tr>
+<th>Vehicle</th>
+<th>Slot</th>
+<th>Entry</th>
+<th>Exit</th>
+<th>Fee</th>
+</tr>
+
+{% for d in data %}
+<tr>
+<td>{{d[2]}}</td>
+<td>{{d[3]}}</td>
+<td>{{d[4]}}</td>
+<td>{{d[5]}}</td>
+<td>{{d[6]}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}
